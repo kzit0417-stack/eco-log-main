@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>eco-log | 기록하고, 만들고, 살아가는 공간</title>
+    <meta name="description" content="개인 블로그와 프로젝트를 한 곳에서 확인하는 eco-log.kr 메인 허브입니다.">
+    
+    <!-- Fonts: Pretendard, Noto Sans KR, DM Sans -->
+    <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Noto+Sans+KR:wght@100..900&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header / Navigation -->
+    <header class="header">
+        <nav class="nav container">
+            <a href="#" class="logo">eco-log</a>
+            <div class="nav-right">
+                <ul class="nav-links">
+                    <li><a href="#blog">writing</a></li>
+                    <li><a href="#projects">projects</a></li>
+                    <li><a href="#about">about</a></li>
+                </ul>
+                <button id="theme-toggle" class="theme-switch" aria-label="다크 모드 전환">
+                    <!-- Moon Icon (Dark Mode Off) -->
+                    <svg class="moon-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+                    <!-- Sun Icon (Dark Mode On) -->
+                    <svg class="sun-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- ① Hero Section -->
+        <section id="hero" class="hero">
+            <div class="hero-content container">
+                <h1 class="hero-title animate-up">eco-log</h1>
+                <p class="hero-subtitle animate-up">“기록하고, 만들고, 살아가는 공간”</p>
+                <div class="hero-buttons animate-up">
+                    <a href="#blog" class="btn btn-primary">블로그 보기</a>
+                    <a href="#projects" class="btn btn-secondary">앱 보기</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- ② Blog Cards Section -->
+        <section id="blog" class="section blog-section">
+            <div class="container">
+                <h2 class="section-title">writing</h2>
+                <div class="card-grid blog-grid">
+                    <!-- Blog Card 1: Dev -->
+                    <article class="card blog-card reveal" data-color="dev">
+                        <div class="card-tag">#개발</div>
+                        <h3 class="card-name">Dev Blog</h3>
+                        <p class="card-desc">기술적인 고민과 배움을 기록하는 공간입니다.</p>
+                        <a href="<!-- TODO: 개발 블로그 링크 입력 -->#" class="card-link">→ 바로가기</a>
+                    </article>
+
+                    <!-- Blog Card 2: Daily -->
+                    <article class="card blog-card reveal" data-color="daily">
+                        <div class="card-tag">#일상</div>
+                        <h3 class="card-name">Daily Life</h3>
+                        <p class="card-desc">평범한 일상 속의 소소한 발견을 담습니다.</p>
+                        <a href="<!-- TODO: 일상 블로그 링크 입력 -->#" class="card-link">→ 바로가기</a>
+                    </article>
+
+                    <!-- Blog Card 3: Hobby -->
+                    <article class="card blog-card reveal" data-color="hobby">
+                        <div class="card-tag">#취미</div>
+                        <h3 class="card-name">Hobby Space</h3>
+                        <p class="card-desc">좋아하는 것들에 대해 깊이 있게 이야기합니다.</p>
+                        <a href="<!-- TODO: 취미 블로그 링크 입력 -->#" class="card-link">→ 바로가기</a>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ③ App / Project Section -->
+        <section id="projects" class="section projects-section">
+            <div class="container">
+                <h2 class="section-title">projects</h2>
+                <div class="card-grid projects-grid">
+                    <!-- Project Card 1: Insomnia Tester -->
+                    <article class="card project-card reveal">
+                        <div class="badge badge-live">배포 완료</div>
+                        <h3 class="card-name">불면증 테스터</h3>
+                        <p class="card-desc">나의 수면 패턴과 불면증 경향을 간단히 확인해보는 테스트입니다.</p>
+                        <a href="https://cerulean-horse-257fcf.netlify.app/" target="_blank" class="btn btn-outline">→ 바로가기</a>
+                    </article>
+
+                    <!-- Project Card 2: Placeholder -->
+                    <article class="card project-card reveal">
+                        <div class="badge badge-planned">기획 중</div>
+                        <h3 class="card-name">TBD Project</h3>
+                        <p class="card-desc">새로운 아이디어를 구상하고 기록하고 있습니다.</p>
+                        <a href="#" class="btn btn-outline disabled">준비 중</a>
+                    </article>
+
+                    <!-- Project Card 3: Placeholder -->
+                    <article class="card project-card reveal">
+                        <div class="badge badge-planned">기획 중</div>
+                        <h3 class="card-name">TBD Project</h3>
+                        <p class="card-desc">멋진 프로젝트가 곧 추가될 예정입니다.</p>
+                        <a href="#" class="btn btn-outline disabled">준비 중</a>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ④ About Section -->
+        <section id="about" class="section about-section">
+            <div class="container reveal">
+                <div class="about-content">
+                    <h2 class="section-title">about eco-log</h2>
+                    <p class="about-text">
+                        <strong>eco-log</strong>는 환경과 생태적 삶을 뜻하는 'eco'와 기록을 의미하는 'log'의 합성어입니다. 
+                        자극적이고 빠른 것보다, 조금은 천천히 흐르더라도 진심이 담긴 기록과 창작물을 채워나가는 개인적인 허브입니다.
+                    </p>
+                    <p class="about-author">
+                        by <!-- TODO: 운영자 이름 입력 -->운영자
+                    </p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ⑤ Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-top">
+                <div class="footer-brand">eco-log.kr</div>
+                <div class="footer-social">
+                    <a href="<!-- TODO: GitHub 링크 -->#" aria-label="GitHub">GitHub</a>
+                    <a href="<!-- TODO: Instagram 링크 -->#" aria-label="Instagram">Instagram</a>
+                    <a href="<!-- TODO: Email 링크 -->#" aria-label="Email">Email</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; <span id="year">2025</span> eco-log.kr. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>
